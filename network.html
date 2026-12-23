@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alerts and Rules</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="demo.js"></script>
+    <script defer src="network.js?v=2"></script>
+  </head>
+  <body>
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">Network</p>
+        <h1>Alerts and Rules</h1>
+        <p class="subtitle">Live alerts and rule files from Snort.</p>
+      </header>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Live Alerts</h2>
+          <button class="ghost small" id="refresh-alerts" type="button">
+            Refresh
+          </button>
+        </div>
+        <p class="muted" id="alert-status">Waiting for server...</p>
+        <ul class="stat-list" id="alert-list"></ul>
+      </section>
+
+      <aside class="summary">
+        <div class="focus-card">
+          <div class="focus-item">
+            <span>Alert log</span>
+            <strong id="log-path">-</strong>
+          </div>
+          <div class="focus-item">
+            <span>Rules directory</span>
+            <strong id="rules-dir">-</strong>
+          </div>
+        </div>
+        <div class="panel-header">
+          <h2>Server IPs</h2>
+          <button class="ghost small" id="refresh-host" type="button">
+            Refresh
+          </button>
+        </div>
+        <p class="muted" id="host-status">Waiting for server...</p>
+        <div class="summary-card">
+          <div class="summary-row">
+            <span>Gateway</span>
+            <strong id="gateway">-</strong>
+          </div>
+        </div>
+        <ul class="stat-list" id="host-ips"></ul>
+        <div class="panel-header">
+          <h2>Connected Devices</h2>
+          <button class="ghost small" id="refresh-neighbors" type="button">
+            Refresh
+          </button>
+        </div>
+        <p class="muted" id="neighbor-status">Waiting for server...</p>
+        <ul class="stat-list" id="neighbor-list"></ul>
+        <div class="panel-header">
+          <h2>Rules</h2>
+          <button class="ghost small" id="refresh-rules" type="button">
+            Reload
+          </button>
+        </div>
+        <p class="muted" id="rules-status">Waiting for server...</p>
+        <ul class="stat-list" id="rule-list"></ul>
+        <a class="nav-card" href="index.html">
+          <div>
+            <span class="badge">Back</span>
+            <h2>Return Home</h2>
+            <p>Go back to the main menu.</p>
+          </div>
+        </a>
+      </aside>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Snort GUI</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="demo.js"></script>
+    <script defer src="index.js?v=2"></script>
+  </head>
+  <body>
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+
+    <main class="shell single">
+      <header class="hero">
+        <p class="eyebrow">Snort GUI</p>
+        <h1>Choose a Control Panel</h1>
+        <p class="subtitle">
+          Each page has its own script and talks to the local backend.
+        </p>
+      </header>
+
+      <section class="panel">
+        <div class="quick-start">
+          <div>
+            <span class="badge">Quick Start</span>
+            <h2>Pick a section</h2>
+            <p>
+              Use these buttons to jump straight to the page you need.
+            </p>
+          </div>
+          <div class="quick-actions">
+            <a class="primary-link" href="local.html">1) Local Setup</a>
+            <a class="primary-link" href="network.html">2) Alerts + Rules</a>
+            <a class="primary-link" href="ids.html">3) Live IDS</a>
+            <a class="primary-link" href="service.html">4) Service Control</a>
+          </div>
+        </div>
+        <div class="panel-header">
+          <h2>Server IPs</h2>
+          <button class="ghost small" id="refresh-host" type="button">
+            Refresh
+          </button>
+        </div>
+        <p class="muted" id="host-status">Waiting for server...</p>
+        <div class="summary-card">
+          <div class="summary-row">
+            <span>Gateway</span>
+            <strong id="gateway">-</strong>
+          </div>
+        </div>
+        <ul class="stat-list" id="host-ips"></ul>
+        <div class="panel-header">
+          <h2>Connected Devices</h2>
+          <button class="ghost small" id="refresh-neighbors" type="button">
+            Refresh
+          </button>
+        </div>
+        <p class="muted" id="neighbor-status">Waiting for server...</p>
+        <ul class="stat-list" id="neighbor-list"></ul>
+        <div class="nav-grid">
+          <a class="nav-card" href="local.html">
+            <div>
+              <span class="badge">1</span>
+              <h2>Local Setup</h2>
+              <p>Read HOME_NET, interface, and config settings.</p>
+            </div>
+          </a>
+          <a class="nav-card" href="network.html">
+            <div>
+              <span class="badge">2</span>
+              <h2>Alerts and Rules</h2>
+              <p>See live alerts and rule files from Snort.</p>
+            </div>
+          </a>
+          <a class="nav-card" href="ids.html">
+            <div>
+              <span class="badge">3</span>
+              <h2>Live IDS</h2>
+              <p>See source IPs and where alerts come from.</p>
+            </div>
+          </a>
+          <a class="nav-card" href="service.html">
+            <div>
+              <span class="badge">4</span>
+              <h2>Service Control</h2>
+              <p>Start, stop, and restart the Snort service.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

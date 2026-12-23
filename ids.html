@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Live IDS</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="demo.js"></script>
+    <script defer src="ids.js?v=2"></script>
+  </head>
+  <body>
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">Live IDS</p>
+        <h1>Source IP Activity</h1>
+        <p class="subtitle">
+          See which source IPs are triggering alerts and where they come from.
+        </p>
+      </header>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Top Source IPs</h2>
+          <button class="ghost small" id="refresh-ids" type="button">
+            Refresh
+          </button>
+        </div>
+        <p class="muted" id="ids-status">Waiting for server...</p>
+        <ul class="stat-list" id="ids-list"></ul>
+      </section>
+
+      <aside class="summary">
+        <div class="panel-header">
+          <h2>Last Alert From Source</h2>
+          <span class="status-pill unknown" id="ids-count">0 sources</span>
+        </div>
+        <p class="muted" id="ids-log">Log: -</p>
+        <div class="summary-card">
+          <div class="summary-row">
+            <span>Selected IP</span>
+            <strong id="ids-ip">-</strong>
+          </div>
+          <div class="summary-row">
+            <span>Hostname</span>
+            <strong id="ids-host">-</strong>
+          </div>
+          <div class="summary-row">
+            <span>Alert count</span>
+            <strong id="ids-total">-</strong>
+          </div>
+        </div>
+        <div class="alert-preview">
+          <p class="muted" id="ids-last">Select a source to view details.</p>
+        </div>
+        <a class="nav-card" href="index.html">
+          <div>
+            <span class="badge">Back</span>
+            <h2>Return Home</h2>
+            <p>Go back to the main menu.</p>
+          </div>
+        </a>
+      </aside>
+    </main>
+  </body>
+</html>

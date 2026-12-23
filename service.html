@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Snort Service</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="demo.js"></script>
+    <script defer src="service.js?v=2"></script>
+  </head>
+  <body>
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">Service</p>
+        <h1>Snort Service Control</h1>
+        <p class="subtitle">Start, stop, or restart the Snort service.</p>
+      </header>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Status</h2>
+          <button class="ghost small" id="refresh-status" type="button">
+            Refresh
+          </button>
+        </div>
+        <p class="muted" id="service-message">Waiting for server...</p>
+        <div class="summary-card">
+          <div class="summary-row">
+            <span>Service state</span>
+            <span id="service-status" class="status-pill unknown">unknown</span>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="ghost" id="stop-service" type="button">Stop</button>
+          <button class="ghost" id="start-service" type="button">Start</button>
+          <button class="primary" id="restart-service" type="button">
+            Restart
+          </button>
+        </div>
+      </section>
+
+      <aside class="summary">
+        <h2>Notes</h2>
+        <p class="muted">
+          Service actions require the backend to run with sudo/admin rights.
+        </p>
+        <a class="nav-card" href="index.html">
+          <div>
+            <span class="badge">Back</span>
+            <h2>Return Home</h2>
+            <p>Go back to the main menu.</p>
+          </div>
+        </a>
+      </aside>
+    </main>
+  </body>
+</html>
